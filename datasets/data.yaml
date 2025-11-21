@@ -1,0 +1,13 @@
+# Base path of the dataset
+path: datasets/
+
+# Image subdirectories for training/validation (relative to "path")
+train: images/train
+val: images/val
+
+# Total number of classes (80 COCO + 1 new)
+nc: 1
+
+# List of class names by index:
+names:
+  0: battery
